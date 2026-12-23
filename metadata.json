@@ -1,0 +1,6 @@
+{
+  "name": "গোপন ভল্ট — ফটো ও ভিডিও ভল্ট",
+  "description": "পাসওয়ার্ড লক, AES-256 এনক্রিপশন ও IndexedDB স্টোরেজসহ নিরাপদ অফলাইন মোবাইল ফটো ও ভিডিও ভল্ট।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

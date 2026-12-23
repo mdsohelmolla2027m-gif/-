@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">গোপন ভল্ট</string>
+    <string name="title_activity_main">গোপন ভল্ট</string>
+    <string name="package_name">com.goponvault.app</string>
+    <string name="custom_url_scheme">com.goponvault.app</string>
+</resources>
